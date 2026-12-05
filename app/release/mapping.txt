@@ -1,0 +1,335 @@
+# compiler: R8
+# compiler_version: 9.5.29
+# min_api: 30
+# common_typos_disable
+# {"id":"com.android.tools.r8.mapping","version":"2.2"}
+# pg_map_id: 774c4d85f6912bd63edfc6e20f17e2bc1709be1e322938fddb9b760e6ec3e8e6
+# pg_map_hash: SHA-256 774c4d85f6912bd63edfc6e20f17e2bc1709be1e322938fddb9b760e6ec3e8e6
+com.paketsoftware.infcats.Cat -> a:
+# {"id":"sourceFile","fileName":"Cat.java"}
+    java.lang.String url -> a
+    int width -> b
+    int height -> c
+    1:3:com.paketsoftware.infcats.Cat readJson(android.util.JsonReader):14:14 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Landroid/util/JsonReader;)La;"}
+    4:5:com.paketsoftware.infcats.Cat readJson(android.util.JsonReader):15:15 -> a
+    6:9:void <init>():7:7 -> a
+    6:9:com.paketsoftware.infcats.Cat readJson(android.util.JsonReader):15 -> a
+    10:12:void <init>():9:9 -> a
+    10:12:com.paketsoftware.infcats.Cat readJson(android.util.JsonReader):15 -> a
+    13:14:void <init>():10:10 -> a
+    13:14:com.paketsoftware.infcats.Cat readJson(android.util.JsonReader):15 -> a
+    15:16:void <init>():11:11 -> a
+    15:16:com.paketsoftware.infcats.Cat readJson(android.util.JsonReader):15 -> a
+    17:22:com.paketsoftware.infcats.Cat readJson(android.util.JsonReader):16:16 -> a
+    23:26:com.paketsoftware.infcats.Cat readJson(android.util.JsonReader):17:17 -> a
+    27:80:com.paketsoftware.infcats.Cat readJson(android.util.JsonReader):18:18 -> a
+    81:84:com.paketsoftware.infcats.Cat readJson(android.util.JsonReader):31:31 -> a
+    85:91:com.paketsoftware.infcats.Cat readJson(android.util.JsonReader):26:26 -> a
+    92:98:com.paketsoftware.infcats.Cat readJson(android.util.JsonReader):23:23 -> a
+    99:102:com.paketsoftware.infcats.Cat readJson(android.util.JsonReader):20:20 -> a
+    103:109:com.paketsoftware.infcats.Cat readJson(android.util.JsonReader):29:29 -> a
+    110:114:com.paketsoftware.infcats.Cat readJson(android.util.JsonReader):34:34 -> a
+com.paketsoftware.infcats.CatItem -> d:
+# {"id":"sourceFile","fileName":"CatItem.java"}
+    android.widget.ImageView imgV -> b
+    java.net.HttpURLConnection conn -> c
+    java.util.concurrent.ExecutorService IMAGE_WORKER -> d
+    2:8:void <clinit>():18:18 -> <clinit>
+    1:12:void setImageURL(java.lang.String):28:28 -> setImageURL
+com.paketsoftware.infcats.CatItem$$ExternalSyntheticLambda0 -> b:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    byte CatItem$$ExternalSyntheticLambda0.$r8$classId -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    java.net.HttpURLConnection com.paketsoftware.infcats.CatItem$$InternalSyntheticLambda$3$03f02de460818536ba50898aa741e4c47d5cdc5034bfb964097cf45cf150736d$0.f$0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ljava/lang/Object;"}
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void CatItem$$ExternalSyntheticLambda0.<init>(java.lang.Object,byte):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:10:void com.paketsoftware.infcats.CatPool.checkPool():35:44 -> run
+    1:10:void com.paketsoftware.infcats.CatPool.lambda$requestItem$0():65 -> run
+    1:10:void CatItem$$ExternalSyntheticLambda0.run():0 -> run
+      # {"id":"com.android.tools.r8.synthesized"}
+    11:12:void com.paketsoftware.infcats.CatPool.checkPool():47:48 -> run
+    11:12:void com.paketsoftware.infcats.CatPool.lambda$requestItem$0():65 -> run
+    11:12:void CatItem$$ExternalSyntheticLambda0.run():0 -> run
+    13:13:void com.paketsoftware.infcats.CatPool.checkPool():39:39 -> run
+    13:13:void com.paketsoftware.infcats.CatPool.lambda$requestItem$0():65 -> run
+    13:13:void CatItem$$ExternalSyntheticLambda0.run():0 -> run
+    14:14:void com.paketsoftware.infcats.CatPool.checkPool():49:49 -> run
+    14:14:void com.paketsoftware.infcats.CatPool.lambda$requestItem$0():65 -> run
+    14:14:void CatItem$$ExternalSyntheticLambda0.run():0 -> run
+    15:15:void com.paketsoftware.infcats.CatPool.checkPool():51:51 -> run
+    15:15:void com.paketsoftware.infcats.CatPool.lambda$requestItem$0():65 -> run
+    15:15:void CatItem$$ExternalSyntheticLambda0.run():0 -> run
+    16:16:void com.paketsoftware.infcats.CatPool.checkPool():56:56 -> run
+    16:16:void com.paketsoftware.infcats.CatPool.lambda$requestItem$0():65 -> run
+    16:16:void CatItem$$ExternalSyntheticLambda0.run():0 -> run
+    17:18:void com.paketsoftware.infcats.CatPool.sortVertical():25:26 -> run
+    17:18:void com.paketsoftware.infcats.CatPool.lambda$requestItem$0():66 -> run
+    17:18:void CatItem$$ExternalSyntheticLambda0.run():0 -> run
+    19:19:void com.paketsoftware.infcats.CatPool.sortVertical():32:32 -> run
+    19:19:void com.paketsoftware.infcats.CatPool.lambda$requestItem$0():66 -> run
+    19:19:void CatItem$$ExternalSyntheticLambda0.run():0 -> run
+    20:23:void com.paketsoftware.infcats.CatPool.lambda$requestItem$0():68:71 -> run
+    20:23:void CatItem$$ExternalSyntheticLambda0.run():0 -> run
+    24:24:void com.paketsoftware.infcats.CatPool.lambda$requestItem$0():70:70 -> run
+    24:24:void CatItem$$ExternalSyntheticLambda0.run():0 -> run
+    25:25:void com.paketsoftware.infcats.CatPool.sortVertical():32:32 -> run
+    25:25:void com.paketsoftware.infcats.CatPool.lambda$requestItem$0():66 -> run
+    25:25:void CatItem$$ExternalSyntheticLambda0.run():0 -> run
+    26:26:void com.paketsoftware.infcats.CatPool.checkPool():56:56 -> run
+    26:26:void com.paketsoftware.infcats.CatPool.lambda$requestItem$0():65 -> run
+    26:26:void CatItem$$ExternalSyntheticLambda0.run():0 -> run
+    27:27:void CatItem$$ExternalSyntheticLambda0.run():0:0 -> run
+com.paketsoftware.infcats.CatItem$$ExternalSyntheticLambda1 -> c:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    byte CatItem$$ExternalSyntheticLambda1.$r8$classId -> a
+      # {"id":"com.android.tools.r8.synthesized"}
+    com.paketsoftware.infcats.CatItem com.paketsoftware.infcats.CatItem$$InternalSyntheticLambda$3$fdd77ff860d10cefeeefff281a013c900e7fb47c80912953415432c5a7ac7a81$0.f$0 -> b
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ljava/lang/Object;"}
+      # {"id":"com.android.tools.r8.synthesized"}
+    java.lang.String com.paketsoftware.infcats.CatItem$$InternalSyntheticLambda$3$fdd77ff860d10cefeeefff281a013c900e7fb47c80912953415432c5a7ac7a81$0.f$1 -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Ljava/lang/Object;"}
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void CatItem$$ExternalSyntheticLambda1.<init>(java.lang.Object,java.lang.Object,byte):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:1:void com.paketsoftware.infcats.CatPool.lambda$requestItem$1(com.paketsoftware.infcats.Cat):72:72 -> run
+    1:1:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+      # {"id":"com.android.tools.r8.synthesized"}
+    2:2:void com.paketsoftware.infcats.reel.ReelItem.<init>(android.content.Context):14:14 -> run
+    2:2:void com.paketsoftware.infcats.CatItem.<init>(android.content.Context):22 -> run
+    2:2:void com.paketsoftware.infcats.CatPool.lambda$requestItem$1(com.paketsoftware.infcats.Cat):72 -> run
+    2:2:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+    3:3:void com.paketsoftware.infcats.reel.ReelItem.<init>(android.content.Context):12:12 -> run
+    3:3:void com.paketsoftware.infcats.CatItem.<init>(android.content.Context):22 -> run
+    3:3:void com.paketsoftware.infcats.CatPool.lambda$requestItem$1(com.paketsoftware.infcats.Cat):72 -> run
+    3:3:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+    4:4:void com.paketsoftware.infcats.reel.ReelItem.<init>(android.content.Context):15:15 -> run
+    4:4:void com.paketsoftware.infcats.CatItem.<init>(android.content.Context):22 -> run
+    4:4:void com.paketsoftware.infcats.CatPool.lambda$requestItem$1(com.paketsoftware.infcats.Cat):72 -> run
+    4:4:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+    5:6:void com.paketsoftware.infcats.reel.ReelItem.<init>(android.content.Context):19:20 -> run
+    5:6:void com.paketsoftware.infcats.CatItem.<init>(android.content.Context):22 -> run
+    5:6:void com.paketsoftware.infcats.CatPool.lambda$requestItem$1(com.paketsoftware.infcats.Cat):72 -> run
+    5:6:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+    7:7:void com.paketsoftware.infcats.CatItem.<init>(android.content.Context):20:20 -> run
+    7:7:void com.paketsoftware.infcats.CatPool.lambda$requestItem$1(com.paketsoftware.infcats.Cat):72 -> run
+    7:7:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+    8:9:void com.paketsoftware.infcats.CatItem.<init>(android.content.Context):23:24 -> run
+    8:9:void com.paketsoftware.infcats.CatPool.lambda$requestItem$1(com.paketsoftware.infcats.Cat):72 -> run
+    8:9:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+    10:11:void com.paketsoftware.infcats.CatPool.lambda$requestItem$1(com.paketsoftware.infcats.Cat):73:74 -> run
+    10:11:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+    12:14:void com.paketsoftware.infcats.reel.Reel.onLoaded(com.paketsoftware.infcats.reel.ReelItem):154:156 -> run
+    12:14:void com.paketsoftware.infcats.CatPool.lambda$requestItem$1(com.paketsoftware.infcats.Cat):74 -> run
+    12:14:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+    15:16:void com.paketsoftware.infcats.reel.ReelItem.prepare():40:41 -> run
+    15:16:void com.paketsoftware.infcats.reel.Reel.onLoaded(com.paketsoftware.infcats.reel.ReelItem):157 -> run
+    15:16:void com.paketsoftware.infcats.CatPool.lambda$requestItem$1(com.paketsoftware.infcats.Cat):74 -> run
+    15:16:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+    17:24:void com.paketsoftware.infcats.reel.Reel.onLoaded(com.paketsoftware.infcats.reel.ReelItem):159:166 -> run
+    17:24:void com.paketsoftware.infcats.CatPool.lambda$requestItem$1(com.paketsoftware.infcats.Cat):74 -> run
+    17:24:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+    25:25:void com.paketsoftware.infcats.reel.Reel.onLoaded(com.paketsoftware.infcats.reel.ReelItem):155:155 -> run
+    25:25:void com.paketsoftware.infcats.CatPool.lambda$requestItem$1(com.paketsoftware.infcats.Cat):74 -> run
+    25:25:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+    26:26:void com.paketsoftware.infcats.reel.Reel.onLoaded(com.paketsoftware.infcats.reel.ReelItem):166:166 -> run
+    26:26:void com.paketsoftware.infcats.CatPool.lambda$requestItem$1(com.paketsoftware.infcats.Cat):74 -> run
+    26:26:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+    27:27:void CatItem$$ExternalSyntheticLambda1.run():0:0 -> run
+    28:28:void com.paketsoftware.infcats.CatItem.lambda$setImageURL$1(android.graphics.drawable.Drawable):36:36 -> run
+    28:28:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+    29:29:void CatItem$$ExternalSyntheticLambda1.run():0:0 -> run
+    30:37:void com.paketsoftware.infcats.CatItem.lambda$setImageURL$0(java.lang.String) -> run
+    30:37:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+    38:38:void com.paketsoftware.infcats.CatItem.lambda$setImageURL$0(java.lang.String):33:33 -> run
+    38:38:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+    39:40:void com.paketsoftware.infcats.CatItem.lambda$setImageURL$0(java.lang.String):38:39 -> run
+    39:40:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+    41:41:void com.paketsoftware.infcats.CatItem.lambda$setImageURL$0(java.lang.String):38:38 -> run
+    41:41:void CatItem$$ExternalSyntheticLambda1.run():0 -> run
+com.paketsoftware.infcats.CatPool -> f:
+# {"id":"sourceFile","fileName":"CatPool.java"}
+    java.util.ArrayList pool -> d
+    java.util.concurrent.ExecutorService POOL_WORKER -> e
+    2:8:void <clinit>():22:22 -> <clinit>
+    1:3:void com.paketsoftware.infcats.reel.ReelItemPool.<init>(android.content.Context):10:10 -> <init>
+    1:3:void <init>(android.content.Context):59 -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lcom/paketsoftware/infcats/MainActivity;)V"}
+    4:5:void com.paketsoftware.infcats.reel.ReelItemPool.<init>(android.content.Context):11:11 -> <init>
+    4:5:void <init>(android.content.Context):59 -> <init>
+    6:16:void com.paketsoftware.infcats.reel.ReelItemPool.<init>(android.content.Context):12:12 -> <init>
+    6:16:void <init>(android.content.Context):59 -> <init>
+    17:24:void <init>(android.content.Context):23:23 -> <init>
+com.paketsoftware.infcats.CatPool$$ExternalSyntheticLambda2 -> e:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    1:3:int com.paketsoftware.infcats.CatPool.lambda$sortVertical$0(com.paketsoftware.infcats.Cat,com.paketsoftware.infcats.Cat):27:29 -> compare
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Ljava/lang/Object;Ljava/lang/Object;)I"}
+    4:4:int com.paketsoftware.infcats.CatPool.lambda$sortVertical$0(com.paketsoftware.infcats.Cat,com.paketsoftware.infcats.Cat):27:27 -> compare
+com.paketsoftware.infcats.MainActivity -> com.paketsoftware.infcats.MainActivity:
+# {"id":"sourceFile","fileName":"MainActivity.java"}
+    float X_DIV_Y -> a
+    1:4:void <init>():13:13 -> <init>
+    1:3:void onCreate(android.os.Bundle):17:17 -> onCreate
+    4:11:void onCreate(android.os.Bundle):18:18 -> onCreate
+    12:15:void onCreate(android.os.Bundle):19:19 -> onCreate
+    16:28:void onCreate(android.os.Bundle):20:20 -> onCreate
+    29:33:void onCreate(android.os.Bundle):22:22 -> onCreate
+    34:38:void onCreate(android.os.Bundle):24:24 -> onCreate
+    39:54:void onCreate(android.os.Bundle):25:25 -> onCreate
+    55:59:void onCreate(android.os.Bundle):26:26 -> onCreate
+    60:67:void onCreate(android.os.Bundle):27:27 -> onCreate
+    68:70:void onCreate(android.os.Bundle):28:28 -> onCreate
+    71:73:void onCreate(android.os.Bundle):30:30 -> onCreate
+    74:77:void onCreate(android.os.Bundle):31:31 -> onCreate
+com.paketsoftware.infcats.reel.Reel -> i:
+# {"id":"sourceFile","fileName":"Reel.java"}
+    android.graphics.Rect wSize -> a
+    java.util.ArrayList items -> b
+    int itemIdx -> c
+    int REEL_SIZE -> d
+      # {"id":"com.android.tools.r8.residualsignature","signature":"B"}
+    float FLICK_PIXELS -> e
+    android.view.View touchPad -> f
+    com.paketsoftware.infcats.reel.ReelItemPool pool -> g
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lk;"}
+    boolean scrolling -> h
+    boolean pressed -> i
+    float downTouchY -> j
+    float lastTouchY -> k
+    float downY -> l
+    long downNano -> m
+    long lastFrameNano -> n
+    float yTouchV -> o
+    int requested -> p
+    1:3:void <init>(android.content.Context):32:32 -> <init>
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lcom/paketsoftware/infcats/MainActivity;)V"}
+    4:11:void <init>(android.content.Context):14:14 -> <init>
+    12:14:void <init>(android.content.Context):15:15 -> <init>
+    15:18:void <init>(android.content.Context):16:16 -> <init>
+    19:20:void <init>(android.content.Context):17:17 -> <init>
+    21:22:void <init>(android.content.Context):21:21 -> <init>
+    23:25:void <init>(android.content.Context):22:22 -> <init>
+    26:27:void <init>(android.content.Context):23:23 -> <init>
+    28:29:void <init>(android.content.Context):24:24 -> <init>
+    30:33:void <init>(android.content.Context):25:25 -> <init>
+    34:35:void <init>(android.content.Context):26:26 -> <init>
+    36:37:void <init>(android.content.Context):27:27 -> <init>
+    38:39:void <init>(android.content.Context):28:28 -> <init>
+    40:41:void <init>(android.content.Context):29:29 -> <init>
+    42:50:void <init>(android.content.Context):33:33 -> <init>
+    51:53:void <init>(android.content.Context):34:34 -> <init>
+    54:62:void <init>(android.content.Context):35:35 -> <init>
+    63:65:void <init>(android.content.Context):36:36 -> <init>
+    66:68:void <init>(android.content.Context):37:37 -> <init>
+    69:71:void <init>(android.content.Context):38:38 -> <init>
+    72:74:void <init>(android.content.Context):39:39 -> <init>
+    75:78:void <init>(android.content.Context):40:40 -> <init>
+    1:1:void scroll(int):203:203 -> a
+    2:2:int clamp(int,int,int):151:151 -> a
+    2:2:void scroll(int):203 -> a
+    3:7:void scroll(int):204:208 -> a
+    8:9:void requestIfNeed():117:118 -> a
+    8:9:void scroll(int):209 -> a
+    10:14:void requestIfNeed():121:125 -> a
+    10:14:void scroll(int):209 -> a
+    15:16:void requestIfNeed():127:128 -> a
+    15:16:void scroll(int):209 -> a
+    17:17:void com.paketsoftware.infcats.CatItem.release():45:45 -> a
+    17:17:void requestIfNeed():128 -> a
+      # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
+    17:17:void scroll(int):209 -> a
+    18:19:void com.paketsoftware.infcats.CatItem.release():45:46 -> a
+    18:19:void requestIfNeed():128 -> a
+    18:19:void scroll(int):209 -> a
+    20:22:void com.paketsoftware.infcats.CatItem.release():48:50 -> a
+    20:22:void requestIfNeed():128 -> a
+    20:22:void scroll(int):209 -> a
+    23:24:void requestIfNeed():129:130 -> a
+    23:24:void scroll(int):209 -> a
+    25:25:void com.paketsoftware.infcats.CatPool.requestItem():64:64 -> a
+    25:25:void requestIfNeed():130 -> a
+    25:25:void scroll(int):209 -> a
+    26:26:void requestIfNeed():131:131 -> a
+    26:26:void scroll(int):209 -> a
+    27:28:void requestIfNeed():133:134 -> a
+    27:28:void scroll(int):209 -> a
+    29:29:void requestIfNeed():136:136 -> a
+    29:29:void scroll(int):209 -> a
+    30:33:void updateVisibility():141:144 -> a
+    30:33:void scroll(int):210 -> a
+    34:35:void com.paketsoftware.infcats.reel.ReelItem.prepare():40:41 -> a
+    34:35:void updateVisibility():144 -> a
+    34:35:void scroll(int):210 -> a
+    36:36:void updateVisibility():146:146 -> a
+    36:36:void scroll(int):210 -> a
+    37:38:void com.paketsoftware.infcats.reel.ReelItem.unprepare():44:45 -> a
+    37:38:void updateVisibility():146 -> a
+    37:38:void scroll(int):210 -> a
+    39:39:void scroll(int):211:211 -> a
+    1:4:void computeScroll():179:182 -> computeScroll
+    5:6:void computeScroll():185:186 -> computeScroll
+    7:8:void computeScroll():189:190 -> computeScroll
+    9:11:void computeScroll():192:194 -> computeScroll
+    12:13:void computeScroll():199:200 -> computeScroll
+    1:1:boolean onKeyDown(int,android.view.KeyEvent):45:45 -> onKeyDown
+    2:3:boolean onKeyDown(int,android.view.KeyEvent):51:52 -> onKeyDown
+    4:5:boolean onKeyDown(int,android.view.KeyEvent):47:48 -> onKeyDown
+    6:6:boolean onKeyDown(int,android.view.KeyEvent):55:55 -> onKeyDown
+    1:3:void onVisibilityChanged(android.view.View,int):108:110 -> onVisibilityChanged
+    4:4:void onVisibilityChanged(android.view.View,int):113:113 -> onVisibilityChanged
+    1:2:void setPool(com.paketsoftware.infcats.reel.ReelItemPool):169:169 -> setPool
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Lk;)V"}
+    3:7:void setPool(com.paketsoftware.infcats.reel.ReelItemPool):170:170 -> setPool
+    8:9:void com.paketsoftware.infcats.reel.ReelItemPool.setOnLoaded(com.paketsoftware.infcats.reel.ReelItemLoaded):15:15 -> setPool
+    8:9:void setPool(com.paketsoftware.infcats.reel.ReelItemPool):170 -> setPool
+      # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
+    10:30:void setPool(com.paketsoftware.infcats.reel.ReelItemPool):171:171 -> setPool
+    31:35:void setPool(com.paketsoftware.infcats.reel.ReelItemPool):173:173 -> setPool
+    36:38:void setPool(com.paketsoftware.infcats.reel.ReelItemPool):174:174 -> setPool
+    39:52:void com.paketsoftware.infcats.CatPool.requestItem():64:64 -> setPool
+    39:52:void setPool(com.paketsoftware.infcats.reel.ReelItemPool):174 -> setPool
+    1:2:void setSize(android.graphics.Rect):214:214 -> setSize
+    3:23:void setSize(android.graphics.Rect):215:215 -> setSize
+    24:32:void setSize(android.graphics.Rect):216:216 -> setSize
+    33:49:void setSize(android.graphics.Rect):217:217 -> setSize
+    50:54:void setSize(android.graphics.Rect):218:218 -> setSize
+com.paketsoftware.infcats.reel.Reel$$ExternalSyntheticLambda0 -> g:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.paketsoftware.infcats.reel.Reel com.paketsoftware.infcats.reel.Reel$$InternalSyntheticLambda$1$2e8812af9d5742e2226b5a736cc2231dd8bb720f734dae14a6753b96b851f352$0.f$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Li;"}
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:6:void Reel$$ExternalSyntheticLambda0.<init>(Reel):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Li;)V"}
+    1:1:boolean com.paketsoftware.infcats.reel.Reel.onTouch(android.view.View,android.view.MotionEvent):59:59 -> onTouch
+    2:8:boolean com.paketsoftware.infcats.reel.Reel.onTouch(android.view.View,android.view.MotionEvent):90:96 -> onTouch
+    9:13:boolean com.paketsoftware.infcats.reel.Reel.onTouch(android.view.View,android.view.MotionEvent):70:74 -> onTouch
+    14:14:boolean com.paketsoftware.infcats.reel.Reel.onTouch(android.view.View,android.view.MotionEvent):76:76 -> onTouch
+    15:21:boolean com.paketsoftware.infcats.reel.Reel.onTouch(android.view.View,android.view.MotionEvent):78:84 -> onTouch
+    22:27:boolean com.paketsoftware.infcats.reel.Reel.onTouch(android.view.View,android.view.MotionEvent):61:66 -> onTouch
+com.paketsoftware.infcats.reel.Reel$$ExternalSyntheticLambda1 -> h:
+# {"id":"sourceFile","fileName":"R8$$SyntheticClass"}
+# {"id":"com.android.tools.r8.synthesized"}
+    com.paketsoftware.infcats.reel.Reel com.paketsoftware.infcats.reel.Reel$$InternalSyntheticLambda$1$4d200ea4682a76d06fd1a944d6a54d9c14fd5ac2684dfd979497084e888dc9c2$0.f$0 -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Li;"}
+      # {"id":"com.android.tools.r8.synthesized"}
+    1:6:void Reel$$ExternalSyntheticLambda1.<init>(Reel):0:0 -> <init>
+      # {"id":"com.android.tools.r8.synthesized"}
+      # {"id":"com.android.tools.r8.residualsignature","signature":"(Li;)V"}
+com.paketsoftware.infcats.reel.ReelItem -> j:
+# {"id":"sourceFile","fileName":"ReelItem.java"}
+    boolean prepared -> a
+    1:17:void setSize(android.graphics.Rect):25:25 -> setSize
+com.paketsoftware.infcats.reel.ReelItemPool -> k:
+# {"id":"sourceFile","fileName":"ReelItemPool.java"}
+    android.content.Context context -> a
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lcom/paketsoftware/infcats/MainActivity;"}
+    android.os.Handler mainHandler -> b
+    com.paketsoftware.infcats.reel.ReelItemLoaded onLoaded -> c
+      # {"id":"com.android.tools.r8.residualsignature","signature":"Lh;"}
